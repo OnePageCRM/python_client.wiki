@@ -1,1 +1,1 @@
-Welcome to the python_client wiki! BY: MOHAMMED ISRAIL
+Welcome to the python_client wiki!
